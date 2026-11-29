@@ -137,7 +137,14 @@
           "price": 66.5,
           "label": "Lancôme Idole Eau de Parfum 50ml 12218754 https://www.lookfantastic.com/p/lancom"
         }
-      ]
+      ],
+      "elsewhere": {
+        "price": 42.3,
+        "shop": "eBay",
+        "url": "https://www.google.com/search?ibp=oshop&q=Lancôme Idôle Eau de Parfum 50ml&prds=productid:15710904789954682000,headlineOfferDocid:15710904789954682000,imageDocid:13007771850781223047,pvt:hg&hl=en&gl=uk&udm=28",
+        "title": "Lancome Idole Now Eau De Parfum 50ml Edp",
+        "checked": "2026-11-29"
+      }
     },
     {
       "id": "la-bomba-intensa",
@@ -539,7 +546,14 @@
           "price": 80.5,
           "label": "Jean Paul Gaultier Scandal Elixir Parfum 80 ml 17623700 https://www.lookfantasti"
         }
-      ]
+      ],
+      "elsewhere": {
+        "price": 69.99,
+        "shop": "eBay - sale4youltd",
+        "url": "https://www.google.com/search?ibp=oshop&q=Jean Paul Gaultier Scandal Elixir 80ml&prds=productid:12236035018024691635,headlineOfferDocid:12236035018024691635,imageDocid:8083799577023595820,rds:PC_17098903821214330008|PROD_PC_17098903821214330008,pvt:hg&hl=en&gl=uk&udm=28",
+        "title": "Jean Paul Gaultier Scandal Elixir 80ml Parfum Spray Genuine",
+        "checked": "2026-11-29"
+      }
     },
     {
       "id": "scandal-elixir-intense",
