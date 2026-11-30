@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:40:11Z",
+  "updated": "2026-11-30T19:26:07Z",
   "items": [
     {
       "id": "idole",
@@ -113,12 +113,16 @@
         {
           "date": "2026-11-29",
           "price": 66.5
+        },
+        {
+          "date": "2026-11-30",
+          "price": 66.5
         }
       ],
       "price": 66.5,
       "inStock": true,
       "lowest": 66.5,
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "checkStatus": "OK",
       "offersSeen": [
         {
@@ -259,12 +263,16 @@
         {
           "date": "2026-11-29",
           "price": 72.1
+        },
+        {
+          "date": "2026-11-30",
+          "price": 72.1
         }
       ],
       "price": 72.1,
       "inStock": true,
       "lowest": 72.1,
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "offersSeen": [
         {
           "price": 49.0,
@@ -393,12 +401,16 @@
         {
           "date": "2026-11-29",
           "price": 76.3
+        },
+        {
+          "date": "2026-11-30",
+          "price": 76.3
         }
       ],
       "price": 76.3,
       "inStock": false,
       "lowest": 76.3,
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "offersSeen": [
         {
           "price": 53.2,
@@ -527,12 +539,16 @@
         {
           "date": "2026-11-29",
           "price": 101.5
+        },
+        {
+          "date": "2026-11-30",
+          "price": 101.5
         }
       ],
       "price": 101.5,
       "inStock": true,
       "lowest": 101.5,
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "offersSeen": [
         {
           "price": 56.0,
@@ -681,12 +697,16 @@
         {
           "date": "2026-11-29",
           "price": 49.5
+        },
+        {
+          "date": "2026-11-30",
+          "price": 49.5
         }
       ],
       "price": 49.5,
       "inStock": false,
       "lowest": 49.5,
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "offersSeen": [
         {
           "price": 102.4,
@@ -819,12 +839,16 @@
         {
           "date": "2026-11-29",
           "price": 75.2
+        },
+        {
+          "date": "2026-11-30",
+          "price": 75.2
         }
       ],
       "price": 75.2,
       "inStock": true,
       "lowest": 65.8,
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "offersSeen": [
         {
           "price": 75.2,
@@ -944,12 +968,16 @@
         {
           "date": "2026-11-29",
           "price": 66.95
+        },
+        {
+          "date": "2026-11-30",
+          "price": 66.95
         }
       ],
       "price": 66.95,
       "inStock": true,
       "lowest": 66.95,
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "checkStatus": "OK",
       "offersSeen": [
         {
@@ -1070,12 +1098,16 @@
         {
           "date": "2026-11-29",
           "price": 52.99
+        },
+        {
+          "date": "2026-11-30",
+          "price": 52.99
         }
       ],
       "price": 52.99,
       "inStock": true,
       "lowest": 52.99,
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "checkStatus": "OK",
       "offersSeen": [
         {
@@ -1196,12 +1228,16 @@
         {
           "date": "2026-11-29",
           "price": 44.99
+        },
+        {
+          "date": "2026-11-30",
+          "price": 44.99
         }
       ],
       "price": 44.99,
       "inStock": true,
       "lowest": 44.99,
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-11-30",
       "checkStatus": "OK",
       "offersSeen": [
         {
