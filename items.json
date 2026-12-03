@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:52:17Z",
+  "updated": "2026-12-03T07:40:49Z",
   "items": [
     {
       "id": "idole",
@@ -121,28 +121,32 @@
         {
           "date": "2026-12-02",
           "price": 66.5
+        },
+        {
+          "date": "2026-12-03",
+          "price": 76.0
         }
       ],
-      "price": 66.5,
+      "price": 76.0,
       "inStock": true,
       "lowest": 66.5,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "checkStatus": "OK",
       "offersSeen": [
         {
-          "price": 43.4,
+          "price": 49.6,
           "label": "Lancôme Idole Eau de Parfum 50ml 12218756 https://www.lookfantastic.com/p/lancom"
         },
         {
-          "price": 77.0,
+          "price": 88.0,
           "label": "Lancôme Idole Eau de Parfum 50ml 14991039 https://www.lookfantastic.com/p/lancom"
         },
         {
-          "price": 88.9,
+          "price": 101.6,
           "label": "Lancôme Idole Eau de Parfum 50ml 12611818 https://www.lookfantastic.com/p/lancom"
         },
         {
-          "price": 66.5,
+          "price": 76.0,
           "label": "Lancôme Idole Eau de Parfum 50ml 12218754 https://www.lookfantastic.com/p/lancom"
         }
       ],
@@ -275,19 +279,23 @@
         {
           "date": "2026-12-02",
           "price": 82.4
+        },
+        {
+          "date": "2026-12-03",
+          "price": 82.4
         }
       ],
       "price": 82.4,
       "inStock": true,
       "lowest": 72.1,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "offersSeen": [
         {
           "price": 56.0,
           "label": "Carolina Herrera La Bomba Intensa Eau de Parfum Refillable 50ml 17854046 https:/"
         },
         {
-          "price": 105.6,
+          "price": 99.0,
           "label": "Carolina Herrera La Bomba Intensa Eau de Parfum Refillable 50ml 17854044 https:/"
         },
         {
@@ -417,12 +425,16 @@
         {
           "date": "2026-12-02",
           "price": 87.2
+        },
+        {
+          "date": "2026-12-03",
+          "price": 87.2
         }
       ],
       "price": 87.2,
       "inStock": false,
       "lowest": 76.3,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "offersSeen": [
         {
           "price": 60.8,
@@ -559,23 +571,27 @@
         {
           "date": "2026-12-02",
           "price": 116.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 101.5
         }
       ],
-      "price": 116.0,
+      "price": 101.5,
       "inStock": true,
       "lowest": 101.5,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "offersSeen": [
         {
-          "price": 64.0,
+          "price": 56.0,
           "label": "Jean Paul Gaultier Scandal Elixir Parfum 80 ml 17623702 https://www.lookfantasti"
         },
         {
-          "price": 116.0,
+          "price": 101.5,
           "label": "Jean Paul Gaultier Scandal Elixir Parfum 80 ml 17623701 https://www.lookfantasti"
         },
         {
-          "price": 92.0,
+          "price": 80.5,
           "label": "Jean Paul Gaultier Scandal Elixir Parfum 80 ml 17623700 https://www.lookfantasti"
         }
       ],
@@ -721,19 +737,23 @@
         {
           "date": "2026-12-02",
           "price": 49.5
+        },
+        {
+          "date": "2026-12-03",
+          "price": 49.5
         }
       ],
       "price": 49.5,
       "inStock": false,
       "lowest": 49.5,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "offersSeen": [
         {
-          "price": 102.4,
+          "price": 89.6,
           "label": "Rabanne Fame Eau De Parfum 50ml 13936232 https://www.lookfantastic.com/p/paco-ra"
         },
         {
-          "price": 128.0,
+          "price": 112.0,
           "label": "Rabanne Fame Eau De Parfum 50ml 13936227 https://www.lookfantastic.com/p/paco-ra"
         },
         {
@@ -741,7 +761,7 @@
           "label": "Rabanne Fame Eau De Parfum 50ml 13936231 https://www.lookfantastic.com/p/paco-ra"
         },
         {
-          "price": 53.6,
+          "price": 46.9,
           "label": "Rabanne Fame Eau De Parfum 50ml 13936230 https://www.lookfantastic.com/p/paco-ra"
         }
       ]
@@ -867,15 +887,19 @@
         {
           "date": "2026-12-02",
           "price": 75.2
+        },
+        {
+          "date": "2026-12-03",
+          "price": 65.8
         }
       ],
-      "price": 75.2,
+      "price": 65.8,
       "inStock": true,
       "lowest": 65.8,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "offersSeen": [
         {
-          "price": 75.2,
+          "price": 65.8,
           "label": "Rabanne Fame In Love Parfum Elixir 50ml 17623714 https://www.lookfantastic.com/p"
         }
       ]
@@ -1000,12 +1024,16 @@
         {
           "date": "2026-12-02",
           "price": 66.95
+        },
+        {
+          "date": "2026-12-03",
+          "price": 66.95
         }
       ],
       "price": 66.95,
       "inStock": true,
       "lowest": 66.95,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "checkStatus": "OK",
       "offersSeen": [
         {
@@ -1134,12 +1162,16 @@
         {
           "date": "2026-12-02",
           "price": 50.99
+        },
+        {
+          "date": "2026-12-03",
+          "price": 50.99
         }
       ],
       "price": 50.99,
       "inStock": true,
       "lowest": 50.99,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "checkStatus": "OK",
       "offersSeen": [
         {
@@ -1268,12 +1300,16 @@
         {
           "date": "2026-12-02",
           "price": 44.99
+        },
+        {
+          "date": "2026-12-03",
+          "price": 44.99
         }
       ],
       "price": 44.99,
       "inStock": true,
       "lowest": 44.99,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "checkStatus": "OK",
       "offersSeen": [
         {
