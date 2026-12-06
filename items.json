@@ -163,11 +163,11 @@
         }
       ],
       "elsewhere": {
-        "price": 42.3,
-        "shop": "eBay",
-        "url": "https://www.google.com/search?ibp=oshop&q=Lancôme Idôle Eau de Parfum 50ml&prds=productid:15710904789954682000,headlineOfferDocid:15710904789954682000,imageDocid:13007771850781223047,pvt:hg&hl=en&gl=uk&udm=28",
-        "title": "Lancome Idole Now Eau De Parfum 50ml Edp",
-        "checked": "2026-11-29"
+        "price": 50.0,
+        "shop": "eBay - hallucagenie",
+        "url": "https://www.google.com/search?ibp=oshop&q=Lancôme Idôle Eau de Parfum 50ml&prds=productid:10964343241275744464,headlineOfferDocid:10964343241275744464,imageDocid:988354216264870866,pvt:hg&hl=en&gl=uk&udm=28",
+        "title": "Lancome Idole - 50ml + 10ml Eau De Parfum - See Description - Uk Stock",
+        "checked": "2026-12-06"
       }
     },
     {
@@ -326,7 +326,14 @@
           "price": 82.4,
           "label": "Carolina Herrera La Bomba Intensa Eau de Parfum Refillable 50ml 17854039 https:/"
         }
-      ]
+      ],
+      "elsewhere": {
+        "price": 78.0,
+        "shop": "Zibella Cosmetics",
+        "url": "https://www.google.com/search?ibp=oshop&q=Carolina Herrera La Bomba Intensa 50ml&prds=productid:10873206044691537849,headlineOfferDocid:10873206044691537849,imageDocid:8484216218564153501,pvt:hg&hl=en&gl=uk&udm=28",
+        "title": "Carolina Herrera La Bomba Intensa Eau de Parfum 50ml Refillable",
+        "checked": "2026-12-06"
+      }
     },
     {
       "id": "good-girl-blush",
@@ -648,7 +655,7 @@
         "shop": "eBay - sale4youltd",
         "url": "https://www.google.com/search?ibp=oshop&q=Jean Paul Gaultier Scandal Elixir 80ml&prds=productid:12236035018024691635,headlineOfferDocid:12236035018024691635,imageDocid:8083799577023595820,rds:PC_17098903821214330008|PROD_PC_17098903821214330008,pvt:hg&hl=en&gl=uk&udm=28",
         "title": "Jean Paul Gaultier Scandal Elixir 80ml Parfum Spray Genuine",
-        "checked": "2026-11-29"
+        "checked": "2026-12-06"
       }
     },
     {
