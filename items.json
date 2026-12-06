@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:44:14Z",
+  "updated": "2026-12-06T15:45:52Z",
   "items": [
     {
       "id": "idole",
@@ -133,12 +133,16 @@
         {
           "date": "2026-12-05",
           "price": 66.5
+        },
+        {
+          "date": "2026-12-06",
+          "price": 66.5
         }
       ],
       "price": 66.5,
       "inStock": true,
       "lowest": 66.5,
-      "lastChecked": "2026-12-05",
+      "lastChecked": "2026-12-06",
       "checkStatus": "OK",
       "offersSeen": [
         {
@@ -299,12 +303,16 @@
         {
           "date": "2026-12-05",
           "price": 82.4
+        },
+        {
+          "date": "2026-12-06",
+          "price": 82.4
         }
       ],
       "price": 82.4,
       "inStock": true,
       "lowest": 72.1,
-      "lastChecked": "2026-12-05",
+      "lastChecked": "2026-12-06",
       "offersSeen": [
         {
           "price": 56.0,
@@ -453,12 +461,16 @@
         {
           "date": "2026-12-05",
           "price": 87.2
+        },
+        {
+          "date": "2026-12-06",
+          "price": 87.2
         }
       ],
       "price": 87.2,
       "inStock": false,
       "lowest": 76.3,
-      "lastChecked": "2026-12-05",
+      "lastChecked": "2026-12-06",
       "offersSeen": [
         {
           "price": 60.8,
@@ -607,12 +619,16 @@
         {
           "date": "2026-12-05",
           "price": 101.5
+        },
+        {
+          "date": "2026-12-06",
+          "price": 101.5
         }
       ],
       "price": 101.5,
       "inStock": true,
       "lowest": 101.5,
-      "lastChecked": "2026-12-05",
+      "lastChecked": "2026-12-06",
       "offersSeen": [
         {
           "price": 56.0,
@@ -781,12 +797,16 @@
         {
           "date": "2026-12-05",
           "price": 49.5
+        },
+        {
+          "date": "2026-12-06",
+          "price": 49.5
         }
       ],
       "price": 49.5,
       "inStock": false,
       "lowest": 49.5,
-      "lastChecked": "2026-12-05",
+      "lastChecked": "2026-12-06",
       "offersSeen": [
         {
           "price": 89.6,
@@ -939,12 +959,16 @@
         {
           "date": "2026-12-05",
           "price": 65.8
+        },
+        {
+          "date": "2026-12-06",
+          "price": 65.8
         }
       ],
       "price": 65.8,
       "inStock": true,
       "lowest": 65.8,
-      "lastChecked": "2026-12-05",
+      "lastChecked": "2026-12-06",
       "offersSeen": [
         {
           "price": 65.8,
@@ -1084,12 +1108,16 @@
         {
           "date": "2026-12-05",
           "price": 66.95
+        },
+        {
+          "date": "2026-12-06",
+          "price": 66.95
         }
       ],
       "price": 66.95,
       "inStock": true,
       "lowest": 66.95,
-      "lastChecked": "2026-12-05",
+      "lastChecked": "2026-12-06",
       "checkStatus": "OK",
       "offersSeen": [
         {
@@ -1230,12 +1258,16 @@
         {
           "date": "2026-12-05",
           "price": 50.99
+        },
+        {
+          "date": "2026-12-06",
+          "price": 50.99
         }
       ],
       "price": 50.99,
       "inStock": true,
       "lowest": 50.99,
-      "lastChecked": "2026-12-05",
+      "lastChecked": "2026-12-06",
       "checkStatus": "OK",
       "offersSeen": [
         {
@@ -1376,17 +1408,25 @@
         {
           "date": "2026-12-05",
           "price": 44.99
+        },
+        {
+          "date": "2026-12-06",
+          "price": 44.99
         }
       ],
       "price": 44.99,
       "inStock": true,
       "lowest": 44.99,
-      "lastChecked": "2026-12-05",
+      "lastChecked": "2026-12-06",
       "checkStatus": "OK",
       "offersSeen": [
         {
           "price": 44.99,
           "label": "Herschel Heritage Duffle - Ash Rose / OS https://herschelsupplyco.co.uk/products"
+        },
+        {
+          "price": 44.99,
+          "label": "Herschel Heritage Duffle 11385-02077-OS https://herschelsupplyco.co.uk/products/"
         }
       ]
     }
