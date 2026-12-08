@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:49:14Z",
+  "updated": "2026-12-08T18:40:52Z",
   "items": [
     {
       "id": "idole",
@@ -141,20 +141,24 @@
         {
           "date": "2026-12-07",
           "price": 76.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 95.0
         }
       ],
-      "price": 76.0,
+      "price": 95.0,
       "inStock": true,
       "lowest": 66.5,
-      "lastChecked": "2026-12-07",
+      "lastChecked": "2026-12-08",
       "checkStatus": "OK",
       "offersSeen": [
         {
-          "price": 43.4,
+          "price": 62.0,
           "label": "Lancôme Idole Eau de Parfum 50ml 12218756 https://www.lookfantastic.com/p/lancom"
         },
         {
-          "price": 77.0,
+          "price": 110.0,
           "label": "Lancôme Idole Eau de Parfum 50ml 14991039 https://www.lookfantastic.com/p/lancom"
         },
         {
@@ -162,7 +166,7 @@
           "label": "Lancôme Idole Eau de Parfum 50ml 12611818 https://www.lookfantastic.com/p/lancom"
         },
         {
-          "price": 76.0,
+          "price": 95.0,
           "label": "Lancôme Idole Eau de Parfum 50ml 12218754 https://www.lookfantastic.com/p/lancom"
         }
       ],
@@ -315,12 +319,16 @@
         {
           "date": "2026-12-07",
           "price": 82.4
+        },
+        {
+          "date": "2026-12-08",
+          "price": 82.4
         }
       ],
       "price": 82.4,
       "inStock": true,
       "lowest": 72.1,
-      "lastChecked": "2026-12-07",
+      "lastChecked": "2026-12-08",
       "offersSeen": [
         {
           "price": 56.0,
@@ -484,12 +492,16 @@
         {
           "date": "2026-12-07",
           "price": 87.2
+        },
+        {
+          "date": "2026-12-08",
+          "price": 87.2
         }
       ],
       "price": 87.2,
       "inStock": true,
       "lowest": 76.3,
-      "lastChecked": "2026-12-07",
+      "lastChecked": "2026-12-08",
       "offersSeen": [
         {
           "price": 60.8,
@@ -646,12 +658,16 @@
         {
           "date": "2026-12-07",
           "price": 116.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 116.0
         }
       ],
       "price": 116.0,
       "inStock": true,
       "lowest": 101.5,
-      "lastChecked": "2026-12-07",
+      "lastChecked": "2026-12-08",
       "offersSeen": [
         {
           "price": 64.0,
@@ -828,12 +844,16 @@
         {
           "date": "2026-12-07",
           "price": 49.5
+        },
+        {
+          "date": "2026-12-08",
+          "price": 49.5
         }
       ],
       "price": 49.5,
       "inStock": false,
       "lowest": 49.5,
-      "lastChecked": "2026-12-07",
+      "lastChecked": "2026-12-08",
       "offersSeen": [
         {
           "price": 102.4,
@@ -994,12 +1014,16 @@
         {
           "date": "2026-12-07",
           "price": 75.2
+        },
+        {
+          "date": "2026-12-08",
+          "price": 75.2
         }
       ],
       "price": 75.2,
       "inStock": true,
       "lowest": 65.8,
-      "lastChecked": "2026-12-07",
+      "lastChecked": "2026-12-08",
       "offersSeen": [
         {
           "price": 75.2,
@@ -1147,12 +1171,16 @@
         {
           "date": "2026-12-07",
           "price": 66.95
+        },
+        {
+          "date": "2026-12-08",
+          "price": 66.95
         }
       ],
       "price": 66.95,
       "inStock": true,
       "lowest": 66.95,
-      "lastChecked": "2026-12-07",
+      "lastChecked": "2026-12-08",
       "checkStatus": "OK",
       "offersSeen": [
         {
@@ -1301,12 +1329,16 @@
         {
           "date": "2026-12-07",
           "price": 50.99
+        },
+        {
+          "date": "2026-12-08",
+          "price": 50.99
         }
       ],
       "price": 50.99,
       "inStock": true,
       "lowest": 50.99,
-      "lastChecked": "2026-12-07",
+      "lastChecked": "2026-12-08",
       "checkStatus": "OK",
       "offersSeen": [
         {
@@ -1455,12 +1487,16 @@
         {
           "date": "2026-12-07",
           "price": 44.99
+        },
+        {
+          "date": "2026-12-08",
+          "price": 44.99
         }
       ],
       "price": 44.99,
       "inStock": true,
       "lowest": 44.99,
-      "lastChecked": "2026-12-07",
+      "lastChecked": "2026-12-08",
       "checkStatus": "OK",
       "offersSeen": [
         {
