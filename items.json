@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:24:45Z",
+  "updated": "2026-12-20T12:31:21Z",
   "items": [
     {
       "id": "idole",
@@ -185,12 +185,16 @@
         {
           "date": "2026-12-19",
           "price": 71.25
+        },
+        {
+          "date": "2026-12-20",
+          "price": 71.25
         }
       ],
       "price": 71.25,
       "inStock": true,
       "lowest": 66.5,
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-20",
       "checkStatus": "OK",
       "offersSeen": [
         {
@@ -403,12 +407,16 @@
         {
           "date": "2026-12-19",
           "price": 82.4
+        },
+        {
+          "date": "2026-12-20",
+          "price": 82.4
         }
       ],
       "price": 82.4,
       "inStock": false,
       "lowest": 72.1,
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-20",
       "offersSeen": [
         {
           "price": 56.0,
@@ -616,12 +624,16 @@
         {
           "date": "2026-12-19",
           "price": 87.2
+        },
+        {
+          "date": "2026-12-20",
+          "price": 87.2
         }
       ],
       "price": 87.2,
       "inStock": true,
       "lowest": 76.3,
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-20",
       "offersSeen": [
         {
           "price": 60.8,
@@ -822,12 +834,16 @@
         {
           "date": "2026-12-19",
           "price": 116.0
+        },
+        {
+          "date": "2026-12-20",
+          "price": 116.0
         }
       ],
       "price": 116.0,
       "inStock": true,
       "lowest": 101.5,
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-20",
       "offersSeen": [
         {
           "price": 64.0,
@@ -1048,12 +1064,16 @@
         {
           "date": "2026-12-19",
           "price": 49.5
+        },
+        {
+          "date": "2026-12-20",
+          "price": 79.2
         }
       ],
-      "price": 49.5,
+      "price": 79.2,
       "inStock": false,
       "lowest": 49.5,
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-20",
       "offersSeen": [
         {
           "price": 102.4,
@@ -1064,7 +1084,7 @@
           "label": "Rabanne Fame Eau De Parfum 50ml 13936227 https://www.lookfantastic.com/p/paco-ra"
         },
         {
-          "price": 49.5,
+          "price": 79.2,
           "label": "Rabanne Fame Eau De Parfum 50ml 13936231 https://www.lookfantastic.com/p/paco-ra"
         },
         {
@@ -1258,12 +1278,16 @@
         {
           "date": "2026-12-19",
           "price": 75.2
+        },
+        {
+          "date": "2026-12-20",
+          "price": 75.2
         }
       ],
       "price": 75.2,
       "inStock": false,
       "lowest": 65.8,
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-20",
       "offersSeen": [
         {
           "price": 75.2,
@@ -1451,12 +1475,16 @@
         {
           "date": "2026-12-19",
           "price": 66.95
+        },
+        {
+          "date": "2026-12-20",
+          "price": 66.95
         }
       ],
       "price": 66.95,
       "inStock": true,
       "lowest": 66.95,
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-20",
       "checkStatus": "OK",
       "offersSeen": [
         {
@@ -1645,12 +1673,16 @@
         {
           "date": "2026-12-19",
           "price": 50.99
+        },
+        {
+          "date": "2026-12-20",
+          "price": 50.99
         }
       ],
       "price": 50.99,
       "inStock": true,
       "lowest": 50.99,
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-20",
       "checkStatus": "OK",
       "offersSeen": [
         {
@@ -1843,12 +1875,16 @@
         {
           "date": "2026-12-19",
           "price": 44.99
+        },
+        {
+          "date": "2026-12-20",
+          "price": 44.99
         }
       ],
       "price": 44.99,
       "inStock": true,
       "lowest": 44.99,
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-20",
       "checkStatus": "OK",
       "offersSeen": [
         {
