@@ -215,11 +215,11 @@
         }
       ],
       "elsewhere": {
-        "price": 42.3,
-        "shop": "eBay",
-        "url": "https://www.google.com/search?ibp=oshop&q=Lancôme Idôle Eau de Parfum 50ml&prds=productid:15710904789954682000,headlineOfferDocid:15710904789954682000,imageDocid:13007771850781223047,rds:PC_128346961764657979|PROD_PC_128346961764657979,pvt:hg&hl=en&gl=uk&udm=28",
-        "title": "Lancome Idole Now Eau De Parfum 50ml Edp",
-        "checked": "2026-12-14"
+        "price": 50.71,
+        "shop": "Zeus Kicks",
+        "url": "https://www.google.com/search?ibp=oshop&q=Lancôme Idôle Eau de Parfum 50ml&prds=productid:2490711396202830800,headlineOfferDocid:2490711396202830800,imageDocid:3937426302968948449,rds:PC_5462834681257091067|PROD_PC_5462834681257091067,pvt:hg&hl=en&gl=uk&udm=28",
+        "title": "Lancôme Idôle Eau de Parfum for women | Zeus Kicks 50ml",
+        "checked": "2026-12-20"
       }
     },
     {
@@ -436,7 +436,7 @@
         "shop": "Zibella Cosmetics",
         "url": "https://www.google.com/search?ibp=oshop&q=Carolina Herrera La Bomba Intensa 50ml&prds=productid:10873206044691537849,headlineOfferDocid:10873206044691537849,imageDocid:8484216218564153501,pvt:hg&hl=en&gl=uk&udm=28",
         "title": "Carolina Herrera La Bomba Intensa Eau de Parfum 50ml Refillable",
-        "checked": "2026-12-14"
+        "checked": "2026-12-20"
       }
     },
     {
@@ -647,7 +647,14 @@
           "price": 87.2,
           "label": "Carolina Herrera Good Girl Blush Eau de Parfum 50ml 14270127 https://www.lookfan"
         }
-      ]
+      ],
+      "elsewhere": {
+        "price": 12.54,
+        "shop": "Pirktukas",
+        "url": "https://www.google.com/search?ibp=oshop&q=Carolina Herrera Good Girl Blush 50ml&prds=productid:3165158268518823719,headlineOfferDocid:3165158268518823719,imageDocid:220640020775319005,pvt:hg&hl=en&gl=uk&udm=28",
+        "title": "Nr157 kvepalai įkvėpti Carolina Herrera - Good Girl Blush 50 ml EDP",
+        "checked": "2026-12-20"
+      }
     },
     {
       "id": "scandal-elixir",
@@ -861,9 +868,9 @@
       "elsewhere": {
         "price": 69.99,
         "shop": "eBay - sale4youltd",
-        "url": "https://www.google.com/search?ibp=oshop&q=Jean Paul Gaultier Scandal Elixir 80ml&prds=productid:12236035018024691635,headlineOfferDocid:12236035018024691635,imageDocid:8083799577023595820,rds:PC_17098903821214330008|PROD_PC_17098903821214330008,pvt:hg&hl=en&gl=uk&udm=28",
+        "url": "https://www.google.com/search?ibp=oshop&q=Jean Paul Gaultier Scandal Elixir 80ml&prds=productid:12236035018024691635,headlineOfferDocid:12236035018024691635,imageDocid:8083799577023595820,rds:PC_12965443079268599699|PROD_PC_12965443079268599699,pvt:hg&hl=en&gl=uk&udm=28",
         "title": "Jean Paul Gaultier Scandal Elixir 80ml Parfum Spray Genuine",
-        "checked": "2026-12-14"
+        "checked": "2026-12-20"
       }
     },
     {
@@ -1091,7 +1098,14 @@
           "price": 53.6,
           "label": "Rabanne Fame Eau De Parfum 50ml 13936230 https://www.lookfantastic.com/p/paco-ra"
         }
-      ]
+      ],
+      "elsewhere": {
+        "price": 31.9,
+        "shop": "eBay",
+        "url": "https://www.google.com/search?ibp=oshop&q=Paco Rabanne Fame 50ml&prds=productid:13632112376447707012,headlineOfferDocid:13632112376447707012,imageDocid:900044607385838655,pvt:hg&hl=en&gl=uk&udm=28",
+        "title": "Paco Rabanne Fame Eau De Parfum Spray 50 Ml Regular Size Refillable",
+        "checked": "2026-12-20"
+      }
     },
     {
       "id": "fame-in-love",
@@ -1895,14 +1909,7 @@
           "price": 44.99,
           "label": "Herschel Heritage Duffle 11385-02077-OS https://herschelsupplyco.co.uk/products/"
         }
-      ],
-      "elsewhere": {
-        "price": 41.0,
-        "shop": "Boutique Retailer",
-        "url": "https://www.google.com/search?ibp=oshop&q=Herschel Heritage Duffle&prds=catalogid:4933547171681253835,productid:9076104294244281396,headlineOfferDocid:2834735943261175962,imageDocid:16301209389869593513,rds:PC_4337248613986469477|PROD_PC_4337248613986469477,gpcid:15731950051292930333,pvt:hg&hl=en&gl=uk&udm=28",
-        "title": "Herschel Supply Co. Herschel Heritage Duffle",
-        "checked": "2026-12-14"
-      }
+      ]
     }
   ]
 }
