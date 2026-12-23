@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:15:16Z",
+  "updated": "2026-12-23T13:58:01Z",
   "items": [
     {
       "id": "idole",
@@ -197,12 +197,16 @@
         {
           "date": "2026-12-22",
           "price": 71.25
+        },
+        {
+          "date": "2026-12-23",
+          "price": 71.25
         }
       ],
       "price": 71.25,
       "inStock": true,
       "lowest": 66.5,
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-23",
       "checkStatus": "OK",
       "offersSeen": [
         {
@@ -427,19 +431,23 @@
         {
           "date": "2026-12-22",
           "price": 82.4
+        },
+        {
+          "date": "2026-12-23",
+          "price": 82.4
         }
       ],
       "price": 82.4,
       "inStock": false,
       "lowest": 72.1,
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-23",
       "offersSeen": [
         {
           "price": 56.0,
           "label": "Carolina Herrera La Bomba Intensa Eau de Parfum Refillable 50ml 17854046 https:/"
         },
         {
-          "price": 99.0,
+          "price": 105.6,
           "label": "Carolina Herrera La Bomba Intensa Eau de Parfum Refillable 50ml 17854044 https:/"
         },
         {
@@ -652,12 +660,16 @@
         {
           "date": "2026-12-22",
           "price": 87.2
+        },
+        {
+          "date": "2026-12-23",
+          "price": 87.2
         }
       ],
       "price": 87.2,
       "inStock": true,
       "lowest": 76.3,
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-23",
       "offersSeen": [
         {
           "price": 60.8,
@@ -877,12 +889,16 @@
         {
           "date": "2026-12-22",
           "price": 116.0
+        },
+        {
+          "date": "2026-12-23",
+          "price": 116.0
         }
       ],
       "price": 116.0,
       "inStock": true,
       "lowest": 101.5,
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-23",
       "offersSeen": [
         {
           "price": 64.0,
@@ -1115,12 +1131,16 @@
         {
           "date": "2026-12-22",
           "price": 79.2
+        },
+        {
+          "date": "2026-12-23",
+          "price": 79.2
         }
       ],
       "price": 79.2,
       "inStock": false,
       "lowest": 49.5,
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-23",
       "offersSeen": [
         {
           "price": 102.4,
@@ -1344,12 +1364,16 @@
         {
           "date": "2026-12-22",
           "price": 75.2
+        },
+        {
+          "date": "2026-12-23",
+          "price": 75.2
         }
       ],
       "price": 75.2,
       "inStock": false,
       "lowest": 65.8,
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-23",
       "offersSeen": [
         {
           "price": 75.2,
@@ -1549,12 +1573,16 @@
         {
           "date": "2026-12-22",
           "price": 66.95
+        },
+        {
+          "date": "2026-12-23",
+          "price": 66.95
         }
       ],
       "price": 66.95,
       "inStock": true,
       "lowest": 66.95,
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-23",
       "checkStatus": "OK",
       "offersSeen": [
         {
@@ -1755,12 +1783,16 @@
         {
           "date": "2026-12-22",
           "price": 50.99
+        },
+        {
+          "date": "2026-12-23",
+          "price": 50.99
         }
       ],
       "price": 50.99,
       "inStock": true,
       "lowest": 50.99,
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-23",
       "checkStatus": "OK",
       "offersSeen": [
         {
@@ -1965,12 +1997,16 @@
         {
           "date": "2026-12-22",
           "price": 44.99
+        },
+        {
+          "date": "2026-12-23",
+          "price": 44.99
         }
       ],
       "price": 44.99,
       "inStock": true,
       "lowest": 44.99,
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-23",
       "checkStatus": "OK",
       "offersSeen": [
         {
